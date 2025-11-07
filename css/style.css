@@ -1,0 +1,53 @@
+:root{
+    --fuentePrincipal: "Stack Sans Headline", sans-serif;
+}
+
+body{
+    text-align: center;
+    background-color: rgba(187, 187, 100, 0.945);
+    margin: 0 15%;
+}
+
+h1,h2,h3,h4{
+    font-family: var(--fuentePrincipal);
+}
+
+h2{
+    margin-top: 0;
+}
+
+label{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: right;
+}
+
+.entrada{
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 5px;
+    margin: 10px auto;
+}
+
+input{
+    width: 150px;
+}
+
+button{
+    font-weight: bold;
+}
+
+.apartado{
+    border: 2px solid black;
+    padding: 15px;
+    margin: 15px 50px;
+}
+
+ul,li{
+    padding: 0;
+    margin: 7.5px 0;
+    text-align: center; 
+}
+
+li{
+    list-style-type: none;
+}
